@@ -1,117 +1,101 @@
-<h1 align="center">I'm Mahoga Yasmith</h1>
+<h1 align="center">Mahoga Yasmith</h1>
 
 <h3 align="center">
-Frontend Developer • Backend Developer • YouTuber • IT Enthusiast
+  BSc (Hons) in Artificial Intelligence Undergraduate
 </h3>
 
 <p align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00FFFF&center=true&vCenter=true&width=600&lines=Frontend+Developer;Backend+Developer;Python+Programmer;Java+Developer;Future+Ethical+Hacker;Lifelong+Learner" alt="Typing SVG" />
+  University of Moratuwa, Sri Lanka
 </p>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=mahogayasmith&label=Profile+Views&color=blue&style=for-the-badge" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1500&color=58A6FF&center=true&vCenter=true&width=500&lines=AI+Undergraduate;Software+Developer;Full+Stack+Developer;Lifelong+Learner" alt="Typing SVG" />
 </p>
-
----
-
-## 🚀 About Me
-
-🎓 AL Completed Student
-
-💻 Passionate about Software Development and Cyber Security
-
-🌱 Currently Learning:
-- Java
-- Python
-- SQL
-- Web Development
-- Ethical Hacking
-
-🔭 Working on Online Platforms & Personal Projects
-
-🎯 Goal: Become a Professional Software Engineer & Certified Ethical Hacker
-
-🌐 Portfolio:
-https://mahogayasmith.github.io/mahoga_newsite/
-
-📧 Email:
-mahogayasmith4mail@gmail.com
-
----
-
-## 🌐 Connect With Me
 
 <p align="center">
-<a href="https://twitter.com/yasmithmahoga">
-<img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white">
-</a>
-
-<a href="https://www.youtube.com/@terriblegeek">
-<img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white">
-</a>
-
-<a href="https://instagram.com">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white">
-</a>
-
-<a href="https://facebook.com">
-<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white">
-</a>
+  <a href="https://mahogayasmith.github.io/mahoga_newsite/">Portfolio</a> •
+  <a href="https://www.youtube.com/@terriblegeek">YouTube</a> •
+  <a href="mailto:mahogayasmith4mail@gmail.com">Email</a>
 </p>
 
 ---
 
-## 💻 Tech Stack
+## About Me
+
+I am an undergraduate pursuing a BSc (Hons) in Artificial Intelligence at the University of Moratuwa, Sri Lanka.
+
+I am passionate about artificial intelligence, software engineering and web development. I enjoy building practical applications, exploring new technologies and continuously improving my programming skills.
+
+- Interested in Artificial Intelligence and Software Engineering
+- Experienced in Java, Python and web development
+- Currently exploring AI, full-stack development and databases
+- Creating educational technology content on YouTube
+
+---
+
+## Education
+
+**BSc (Hons) in Artificial Intelligence**  
+University of Moratuwa, Sri Lanka  
+Undergraduate
+
+---
+
+## Technical Skills
+
+**Programming Languages**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=java,python,js,c" />
+</p>
+
+**Web Development**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,bootstrap,php" />
+</p>
+
+**Databases & Tools**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,linux,figma" />
+</p>
+
+---
+
+## Areas of Interest
+
+- Artificial Intelligence
+- Machine Learning
+- Software Engineering
+- Full Stack Development
+- Computer Vision
+- Database Systems
+
+---
+
+## GitHub Statistics
 
 <p align="center">
-
-<img src="https://skillicons.dev/icons?i=html,css,js,java,python,mysql,linux,git,github,vscode,figma,androidstudio" />
-
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mahogayasmith&show_icons=true&theme=transparent&hide_border=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahogayasmith&layout=compact&theme=transparent&hide_border=true" />
 </p>
-
----
-
-## 📊 GitHub Statistics
 
 <p align="center">
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=mahogayasmith&show_icons=true&theme=tokyonight"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mahogayasmith&layout=compact&theme=tokyonight"/>
+  <img src="https://streak-stats.demolab.com?user=mahogayasmith&theme=transparent&hide_border=true" />
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+## Connect With Me
+
+- **Portfolio:** [mahogayasmith.github.io](https://mahogayasmith.github.io/mahoga_newsite/)
+- **YouTube:** [Terrible Geek](https://www.youtube.com/@terriblegeek)
+- **Twitter:** [@yasmithmahoga](https://twitter.com/yasmithmahoga)
+- **Email:** [mahogayasmith4mail@gmail.com](mailto:mahogayasmith4mail@gmail.com)
+
+---
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=mahogayasmith&theme=tokyonight" />
+  <i>Learning, building and innovating.</i>
 </p>
-
----
-
-## 🏆 GitHub Trophies
-
-<p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=mahogayasmith&theme=tokyonight&row=1&column=7" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mahogayasmith&theme=tokyo-night" />
-</p>
-
----
-
-## 💡 Quote
-
-<p align="center">
-
-"Success is built through continuous learning, consistent effort, and disciplined execution."
-
-</p>
-
----
-
-<h3 align="center">⚡ Building the Future, One Line of Code at a Time ⚡</h3>
