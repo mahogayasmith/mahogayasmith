@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Mahoga Yasmith</h1>
+<h1 align="center">I'm Mahoga Yasmith</h1>
 
 <h3 align="center">
 Frontend Developer • Backend Developer • YouTuber • IT Enthusiast
